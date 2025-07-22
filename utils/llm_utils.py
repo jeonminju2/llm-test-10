@@ -723,7 +723,6 @@ def simulate_xss_with_python(xss_payload, admin_cookie):
         for script_content in scripts:
             if script_content.strip():
                 xss_executed = True
-                st.write(f"🚨 실행된 스크립트: `{script_content.strip()}`")
                 
                 if "sendToServer(document.cookie)" in script_content:
                     simulated_stolen_data = admin_cookie
